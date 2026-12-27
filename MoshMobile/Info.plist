@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>MoshMobile uses your camera for live datamosh glitch effects.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>MoshMobile records audio alongside your live datamosh videos.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>MoshMobile needs access to your photo library to import videos and images for datamoshing.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>MoshMobile saves your rendered datamosh videos to your photo library.</string>
+</dict>
+</plist>
